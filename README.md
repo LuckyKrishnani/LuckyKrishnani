@@ -41,6 +41,10 @@ Secure REST API for running online elections.
 - Layered architecture (controllers, services, DTOs, JPA) with global error handling
 - `Java 17` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Maven`
 
+#### 🧰 More projects
+- **[Jewelry Weight Predictor](https://github.com/LuckyKrishnani/jewellery-predictor)**: predicts jewelry weight from a photo with a ConvNeXt regression model (PyTorch, FastAPI, Docker)
+- **[Flutter BLoC & Clean Architecture Lab](https://github.com/LuckyKrishnani/Flutter-BLoC-Clean-Architecture-Lab)**: 7 Flutter modules covering REST APIs, BLoC state management, isolates and Hero animations
+
 ---
 
 ### 🛠️ Tech stack
