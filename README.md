@@ -21,7 +21,7 @@
 
 ### 🌟 Featured projects
 
-#### 💍 [AI-Powered Gold & Jewelry Assistant](https://github.com/LuckyKrishnani/AI-powered-gold-and-jewelery-assistant) — *Final Year Project*
+#### 💍 [AI-Powered Gold & Jewelry Assistant](https://github.com/LuckyKrishnani/AI-powered-gold-and-jewelry-assistant) — *Final Year Project*
 A Flutter mobile app on top of five AI microservices behind an Nginx gateway.
 - **Virtual try-on** with a real-time AR overlay from the phone camera
 - **Gold chatbot** with RNN-based gold price prediction
@@ -29,15 +29,17 @@ A Flutter mobile app on top of five AI microservices behind an Nginx gateway.
 - **Custom jewelry designs** generated from text with FLUX
 - `Flutter` `Riverpod` `FastAPI` `Flask` `PyTorch` `PostgreSQL` `Redis` `Docker` `Nginx` `Firebase`
 
-#### 🎙️ [Automated Meeting Minutes Generator](https://github.com/LuckyKrishnani/Automated-Meeting-Minutes-Generation-ASR-LLMs-)
+#### 🎙️ [Automated Meeting Minutes Generator](https://github.com/LuckyKrishnani/Automated-Meeting-Minutes-Generation-ASR-LLMs)
 Turns meeting recordings into structured minutes: summary, decisions and action items.
 - Whisper ASR → Qwen-2.5-7B / LLaMA-3.1-8B summarisation → JSON / HTML / PDF export
 - Evaluated with WER, CER, BLEU and ROUGE; containerised with Docker
 - `Python` `Whisper` `LLMs` `Streamlit` `FFmpeg` `Docker`
 
-#### 🗳️ [Online Voting & Election Management System](https://github.com/LuckyKrishnani/Voting_App)
-Election management app for setting up elections, casting votes and tallying results.
-- `Java`
+#### 🗳️ [VotingBank: Online Voting & Election System](https://github.com/LuckyKrishnani/Voting_App)
+Secure REST API for running online elections.
+- JWT authentication, election and candidate management, and vote casting with validation
+- Layered architecture (controllers, services, DTOs, JPA) with global error handling
+- `Java 17` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` `Maven`
 
 ---
 
@@ -62,6 +64,7 @@ Election management app for setting up elections, casting votes and tallying res
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 </p>
 
 **Data & DevOps**
